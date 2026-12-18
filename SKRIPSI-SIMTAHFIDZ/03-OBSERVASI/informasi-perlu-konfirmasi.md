@@ -13,7 +13,7 @@ Status: `BELUM` / `SUDAH`
 | 2 | Jumlah siswa kelas 4 | Data sekolah / wali kelas | BELUM | |
 | 3 | Jumlah rombel/kelas paralel kelas 4 | Data sekolah | BELUM | |
 | 4 | Jumlah guru tahfidz dan wali kelas kelas 4 | Wawancara | BELUM | |
-| 5 | Alasan pemilihan kelas 4 (arahan sekolah atau pertimbangan lain) | Peneliti / pihak sekolah | BELUM | |
+| 5 | Alasan pemilihan kelas 4 | Peneliti / pihak sekolah | SEBAGIAN | Alasan akademik dari peneliti sudah ada di identitas-penelitian.md bagian 5.4. Alasan dari pihak sekolah (jika ada) belum disebutkan. |
 | 6 | Izin penelitian dan batasan penggunaan data siswa | Pihak sekolah | BELUM | |
 
 ## B. Program dan target hafalan
@@ -57,4 +57,17 @@ Status: `BELUM` / `SUDAH`
 | 26 | Metode pengumpulan data dan teknik sampling/responden | BELUM |
 | 27 | Metode pengujian sistem (mis. black box, UAT) | BELUM |
 | 28 | Teknologi final (Laravel/PHP, MySQL, Bootstrap atau Tailwind) | BELUM |
-| 29 | Isi ringkasan pedoman kampus pada buku-panduan-kampus.md | BELUM |
+| 29 | Isi ringkasan pedoman kampus pada buku-panduan-kampus.md | DRAF DIBUAT (perlu dicek peneliti) |
+
+## G. Terkait pedoman kampus
+| No | Hal yang perlu dikonfirmasi | Sumber yang disarankan | Status |
+|----|-----------------------------|------------------------|--------|
+| 30 | Nama lengkap, NIM, dan dosen pembimbing (untuk halaman judul dan pengesahan) | Peneliti | BELUM |
+| 31 | Jenis skripsi yang dipakai: Skripsi Program (BAB I–VI) atau Non Program | Dosen pembimbing / prodi | BELUM |
+| 32 | Daftar pustaka: pedoman menyebut APA 7 wajib, tetapi contoh pada bagian 6.12 tidak berformat APA. Format mana yang dipakai? | Dosen pembimbing | BELUM |
+| 33 | Syarat sumber: minimal 10 jurnal (maks. 5 tahun terakhir) di BAB II, minimal 12 buku di daftar pustaka. Apakah keduanya berlaku bersamaan? | Dosen pembimbing | BELUM |
+| 34 | Minimal 1 rujukan dari Jurnal Bangkit Indonesia: artikel mana yang relevan dengan topik | Peneliti (cari dan verifikasi sendiri) | BELUM |
+| 35 | Berita acara dan dokumentasi pengujian di sekolah (wajib jika objek penelitian instansi) | Pihak sekolah | BELUM |
+| 36 | Judul maksimal 4 baris pada halaman judul: cek panjang judul dengan font 14 pt kapital | Peneliti | BELUM |
+| 37 | Rencana jadwal penelitian (bentuk tabel) | Peneliti | BELUM |
+| 38 | Ketentuan format jurnal skripsi (template Bangkit Indonesia) sebagai luaran | Dosen pembimbing / prodi | BELUM |
