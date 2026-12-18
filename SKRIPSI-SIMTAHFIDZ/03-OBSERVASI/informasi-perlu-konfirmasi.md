@@ -30,12 +30,12 @@ Status: `BELUM` / `SUDAH`
 | 11 | Alur setoran hafalan (siapa, kapan, bagaimana) | Observasi / wawancara | SUDAH | alurnya yaitu, siswa pergi binnazor ke ust Muhammad, setelah selesai binnazor (membaca iqro/alquran selanjutnya siswa setoran hafalan ke ustz. Sumaibatul asslamiyah |
 | 12 | Cara pencatatan setoran dan murojaah saat ini | Observasi / dokumen | SUDAH | selama ini catatan masih menggunakan buku masing masing siswa |
 | 13 | Format buku/lembar catatan yang digunakan | Dokumen sekolah | SUDAH | menggunakan buku siswa |
-| 14 | Kendala dalam pencatatan dan pemantauan saat ini | Wawancara guru | BELUM |kendalanya bukunya mudah rusak, basah, hilang |
+| 14 | Kendala dalam pencatatan dan pemantauan saat ini | Wawancara guru | SUDAH |kendalanya bukunya mudah rusak, basah, hilang |
 
 ## D. Metode penilaian dan evaluasi
 | No | Informasi | Sumber yang disarankan | Status | Hasil |
 |----|-----------|------------------------|--------|-------|
-| 15 | Aspek penilaian yang dipakai (apakah tajwid, kelancaran, makharijul huruf sesuai praktik sekolah) | Wawancara / rubrik sekolah | BELUM | ya |
+| 15 | Aspek penilaian yang dipakai (apakah tajwid, kelancaran, makharijul huruf sesuai praktik sekolah) | Wawancara / rubrik sekolah | SUDAH | ya |
 | 16 | Skala dan kriteria penilaian | Rubrik sekolah | SUDAH |lancar/mengulang |
 | 17 | Cara menentukan capaian/ketuntasan hafalan | Wawancara / kurikulum | SUDAH |mengikuti ujian bil ghoib yangg diselenggarakan ketika sudah menghafal 1 juz |
 | 18 | Frekuensi evaluasi (harian, mingguan, semester) | Wawancara | BELUM |harian, mingguan, semester |
