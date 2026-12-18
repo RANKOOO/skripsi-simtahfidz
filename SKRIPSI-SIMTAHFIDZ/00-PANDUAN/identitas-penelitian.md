@@ -44,11 +44,13 @@ Catatan: uraian kondisi lapangan (permasalahan pencatatan, kebutuhan guru, dan s
 Sistem dapat dirancang dengan struktur data dan fitur manajemen kelas yang tidak terkunci pada kelas 4 (misalnya relasi santri–kelas pada basis data), sehingga kelas lain dapat ditambahkan nanti. Dalam penelitian ini, hanya data dan pengujian kelas 4 yang dicakup.
 
 ### 5.4 Alasan pemilihan kelas 4
-- Alasan faktual dari sekolah (mis. arahan sekolah, kondisi program tahfidz, atau pertimbangan lain): **[BELUM DIKONFIRMASI — menunggu penjelasan peneliti]**
-- Alasan akademik yang lazim untuk pembatasan subjek (usulan, perlu disetujui/diubah peneliti): **[DRAF]**
-  - Membatasi ruang lingkup agar pengumpulan data, implementasi, dan pengujian dapat diselesaikan secara mendalam dalam waktu penelitian.
-  - Menjaga konsistensi data dan metode penilaian karena subjek berasal dari satu tingkat kelas.
-  - Memudahkan verifikasi kebutuhan sistem dengan guru dan pihak terkait pada satu kelompok yang jelas.
+### Alasan Pemilihan Kelas 4
+
+Penelitian ini difokuskan pada kelas 4 SD Islam Mambaus Sholah dengan pertimbangan untuk membatasi ruang lingkup penelitian agar proses analisis kebutuhan, perancangan, pembangunan, implementasi, dan pengujian sistem dapat dilaksanakan secara lebih terarah dan mendalam.
+
+Pembatasan pada satu tingkat kelas memungkinkan penelitian berfokus pada kebutuhan pengguna, proses pencatatan setoran hafalan, kegiatan murojaah, serta pemantauan capaian tahfidz dalam lingkup yang terukur. Dengan demikian, sistem yang dikembangkan dapat disesuaikan dengan kebutuhan operasional pengguna pada kelas yang menjadi objek penelitian.
+
+Pemilihan kelas 4 juga merupakan bentuk pembatasan ruang lingkup agar penelitian dapat diselesaikan sesuai dengan waktu, sumber daya, dan tahapan penelitian yang telah direncanakan. Sistem tetap dapat dirancang dengan struktur yang memungkinkan pengembangan untuk kelas lain pada masa mendatang, tetapi pengembangan dan pengujian dalam penelitian ini dibatasi pada kelas 4.
 
 ## 6. Rumusan Masalah **[DRAF — menunggu persetujuan]**
 1. Bagaimana merancang dan membangun sistem informasi monitoring hafalan Al-Qur'an berbasis web bagi santri kelas 4 SD Islam Mambaus Sholah?
