@@ -21,7 +21,7 @@ Pedoman membedakan **Skripsi Program** (Bagian 4) dan **Skripsi Non Program** (B
 | BAB V | Implementasi dan Pengujian | Penutup |
 | BAB VI | Penutup | (tidak ada) |
 
-Penelitian ini membangun sistem, sehingga yang paling sesuai tampaknya **Skripsi Program**. Ini belum dikonfirmasi dosen pembimbing.
+Peneliti sudah mengonfirmasi bahwa jenis skripsinya **Skripsi Program (pemrograman)**, sehingga kerangka BAB I–VI pada Bagian 4 yang dipakai.
 
 ## 3. Proposal Skripsi Program (hlm. 3–7)
 **Halaman judul:** judul, tulisan "SKRIPSI" (pada proposal tertulis "PROPOSAL SKRIPSI"), nama, NIM, lambang kampus, program studi, nama perguruan tinggi, kota, tahun pengajuan. Judul **tidak lebih dari 4 baris**.
@@ -101,13 +101,12 @@ Penelitian ini membangun sistem, sehingga yang paling sesuai tampaknya **Skripsi
 Contoh halaman pernyataan bebas plagiat (bermaterai), abstrak Indonesia dan Inggris, daftar riwayat hidup (foto 4x6), sampul samping, cover CD skripsi, dan **template jurnal Bangkit Indonesia** (Lampiran 19, ISSN 2337-4055; 6–12 halaman menurut template). Perlu dikonfirmasi apakah jurnal skripsi menjadi syarat.
 
 ## 7. Hal yang tidak jelas atau saling berbeda dalam pedoman
-Konfirmasikan ke dosen pembimbing sebelum menulis:
+Konfirmasikan ke dosen pembimbing sebelum menulis (jenis skripsi sudah dikonfirmasi peneliti):
 1. **Gaya sitasi:** bagian 6.9 menyebut APA, tetapi contoh yang diberi label "MLA" berformat APA. Bagian 6.10–6.11 mengatur catatan kaki (footnote, Ibid., Op. Cit., Loc. Cit.), padahal sitasi APA bersifat in-text.
 2. **Contoh daftar pustaka** di bagian 6.12 tidak berformat APA, sedangkan bagian lain mewajibkan APA 7.
 3. **Syarat sumber:** minimal 10 jurnal (≤5 tahun) pada BAB II, dan minimal 12 buku pada daftar pustaka. Pedoman tidak menjelaskan bagaimana keduanya dikombinasikan.
 4. **Batas "5 tahun terakhir"** dihitung dari tahun penulisan atau tahun pedoman (2022). Sebaiknya ditanyakan.
 5. **Teks cover/judul** pada bagian 6.2 menyebut program studi Sistem Informasi Konsentrasi Komputer Akuntansi, sedangkan contoh skripsi Teknik Informatika (Lampiran 9–10) memakai "Program Studi Teknik Informatika".
-6. **Jenis skripsi** (Program atau Non Program) menentukan struktur bab; konfirmasi sebelum menulis BAB I.
 
 ## 8. Implikasi untuk repository ini
 - Struktur `01-PROPOSAL` (BAB I–III) sudah sesuai kerangka proposal Skripsi Program.
