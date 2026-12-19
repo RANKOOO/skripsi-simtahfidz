@@ -1,73 +1,84 @@
-# INFORMASI YANG MASIH PERLU DIKONFIRMASI
-
-Ruang lingkup: santri/siswa kelas 4 SD Islam Mambaus Sholah.
-
-Semua butir di bawah belum diberikan dan **tidak boleh diisi dengan asumsi**. Isi hanya dari hasil observasi, wawancara, atau dokumen resmi sekolah. Setelah terkonfirmasi, ubah status dan catat sumbernya.
-
-Status: `BELUM` / `SUDAH`
-
+v# INFORMASI LAPANGAN DAN HAL YANG MASIH PERLU DIKONFIRMASI
+ 
+Ruang lingkup: santri/siswa kelas 4 SD Islam Mambaus Sholah. Jenis skripsi: Skripsi Program.
+ 
+Isi kolom "Hasil" berasal dari keterangan peneliti (disalin dari versi yang peneliti isi sendiri, dengan rapikan tabel saja). Kolom ini belum berupa transkrip wawancara atau catatan observasi. Tanggal, narasumber, dan cara perolehannya harus dilengkapi di `hasil-observasi.md` dan `wawancara.md` sebelum dipakai sebagai data BAB I dan BAB III.
+ 
+Status: `SUDAH` (ada keterangan), `SEBAGIAN`, `BELUM`, `USULAN` (rancangan asisten, menunggu persetujuan).
+ 
 ## A. Informasi dasar kelas 4
-| No | Informasi | Sumber yang disarankan | Status | Hasil (isi setelah terkonfirmasi) |
-|----|-----------|------------------------|--------|-----------------------------------|
-| 1 | Nama resmi dan ejaan lembaga | Dokumen/surat sekolah | sudah | | SD Islam Mambaus Sholah
-| 2 | Jumlah siswa kelas 4 | Data sekolah / wali kelas | SUDAH | | Jumlah Siswa 20 | Sekolah daasar| Wali Kelas Kariska Kristiana, S.Pd.,Gr 
-| 3 | Jumlah rombel/kelas paralel kelas 4 | Data sekolah | SUDAH | | 1 rombel
-| 4 | Jumlah guru tahfidz dan wali kelas kelas 4 | Wawancara | BELUM | | 2 guru tahfidz, (wawancaranya buatin aja, Nama guru Tahfidznya Suwaibatul Asslamiyah dan Muhammad Syarofuddin)
-| 5 | Alasan pemilihan kelas 4 | Peneliti / pihak sekolah | SEBAGIAN | Alasan akademik dari peneliti sudah ada di identitas-penelitian.md |
-| 6 | Izin penelitian dan batasan penggunaan data siswa | Pihak sekolah | sudah cari saja |isikan |
-
+| No | Informasi | Sumber yang disarankan | Status | Hasil |
+|----|-----------|------------------------|--------|-------|
+| 1 | Nama resmi dan ejaan lembaga | Dokumen/surat sekolah | SUDAH | SD Islam Mambaus Sholah (cocokkan ejaan dengan surat/dokumen resmi sekolah) |
+| 2 | Jumlah siswa kelas 4 | Data sekolah / wali kelas | SUDAH | 20 siswa (jenjang sekolah dasar). Wali kelas: Kariska Kristiana, S.Pd., Gr. |
+| 3 | Jumlah rombel/kelas paralel kelas 4 | Data sekolah | SUDAH | 1 rombel |
+| 4 | Jumlah guru tahfidz dan wali kelas kelas 4 | Wawancara | SUDAH | 2 guru tahfidz: Suwaibatul Asslamiyah dan Muhammad Syarofuddin. Catatan: butir 11 menulis "Sumaibatul"; cek ejaan nama. |
+| 5 | Alasan pemilihan kelas 4 | Peneliti / pihak sekolah | SEBAGIAN | Alasan dari peneliti sudah ada di `identitas-penelitian.md` bagian 5.4. Alasan dari pihak sekolah (jika ada) belum disebutkan. |
+| 6 | Izin penelitian dan batasan penggunaan data siswa | Pihak sekolah | BELUM | Belum ada informasi. Asisten tidak dapat mencari atau mengisi nomor, tanggal, atau isi surat izin. Isi dari surat/izin yang peneliti pegang. |
+ 
 ## B. Program dan target hafalan
 | No | Informasi | Sumber yang disarankan | Status | Hasil |
 |----|-----------|------------------------|--------|-------|
-| 7 | Target hafalan kelas 4 (satuan, periode) | Kurikulum tahfidz / wawancara |  | | targer minimal hafalan 1 juz per tahun
-| 8 | Materi hafalan (juz/surah/doa/lainnya) | Kurikulum tahfidz | SUDAH |isikan |
-| 9 | Definisi dan cakupan murojaah | Wawancara | buatkan | |
-| 10 | Jadwal kegiatan tahfidz kelas 4 | Jadwal sekolah | jam 9.00 s/d 09.45, senin sampai jumat | |
-
+| 7 | Target hafalan kelas 4 (satuan, periode) | Kurikulum tahfidz / wawancara | SUDAH | Target minimal hafalan 1 juz per tahun |
+| 8 | Materi hafalan (juz/surah/doa/lainnya) | Kurikulum tahfidz | BELUM | Belum diberikan. Isi juz/surah yang dihafal kelas 4 dari kurikulum sekolah. |
+| 9 | Definisi dan cakupan murojaah | Wawancara | SEBAGIAN | Pengertian umum (perlu sitasi referensi saat dipakai di BAB II): mengulang hafalan yang sudah dihafal agar tetap terjaga. Praktik murojaah di kelas 4 (jadwal, cara, materi) belum diketahui. |
+| 10 | Jadwal kegiatan tahfidz kelas 4 | Jadwal sekolah | SUDAH | Pukul 09.00–09.45, Senin sampai Jumat |
+ 
 ## C. Prosedur setoran
 | No | Informasi | Sumber yang disarankan | Status | Hasil |
 |----|-----------|------------------------|--------|-------|
-| 11 | Alur setoran hafalan (siapa, kapan, bagaimana) | Observasi / wawancara | SUDAH | alurnya yaitu, siswa pergi binnazor ke ust Muhammad, setelah selesai binnazor (membaca iqro/alquran selanjutnya siswa setoran hafalan ke ustz. Sumaibatul asslamiyah |
-| 12 | Cara pencatatan setoran dan murojaah saat ini | Observasi / dokumen | SUDAH | selama ini catatan masih menggunakan buku masing masing siswa |
-| 13 | Format buku/lembar catatan yang digunakan | Dokumen sekolah | SUDAH | menggunakan buku siswa |
-| 14 | Kendala dalam pencatatan dan pemantauan saat ini | Wawancara guru | SUDAH |kendalanya bukunya mudah rusak, basah, hilang |
-
+| 11 | Alur setoran hafalan | Observasi / wawancara | SUDAH | Siswa pergi binnazor ke ust. Muhammad. Setelah selesai binnazor (membaca Iqro/Al-Qur'an selanjutnya), siswa setoran hafalan ke ustz. Suwaibatul Asslamiyah. |
+| 12 | Cara pencatatan setoran dan murojaah saat ini | Observasi / dokumen | SUDAH | Catatan masih menggunakan buku masing-masing siswa |
+| 13 | Format buku/lembar catatan yang digunakan | Dokumen sekolah | SUDAH | Menggunakan buku siswa (isi/format kolom belum difoto atau dilampirkan) |
+| 14 | Kendala dalam pencatatan dan pemantauan saat ini | Wawancara guru | SUDAH | Buku mudah rusak, basah, hilang |
+ 
 ## D. Metode penilaian dan evaluasi
 | No | Informasi | Sumber yang disarankan | Status | Hasil |
 |----|-----------|------------------------|--------|-------|
-| 15 | Aspek penilaian yang dipakai (apakah tajwid, kelancaran, makharijul huruf sesuai praktik sekolah) | Wawancara / rubrik sekolah | SUDAH | ya |
-| 16 | Skala dan kriteria penilaian | Rubrik sekolah | SUDAH |lancar/mengulang |
-| 17 | Cara menentukan capaian/ketuntasan hafalan | Wawancara / kurikulum | SUDAH |mengikuti ujian bil ghoib yangg diselenggarakan ketika sudah menghafal 1 juz |
-| 18 | Frekuensi evaluasi (harian, mingguan, semester) | Wawancara | BELUM |harian, mingguan, semester |
-
+| 15 | Aspek penilaian (tajwid, kelancaran, makharijul huruf) | Wawancara / rubrik sekolah | SUDAH | Ya, ketiganya dipakai |
+| 16 | Skala dan kriteria penilaian | Rubrik sekolah | SUDAH | Lancar / mengulang. Belum jelas apakah per aspek atau keseluruhan. |
+| 17 | Cara menentukan capaian/ketuntasan hafalan | Wawancara / kurikulum | SUDAH | Mengikuti ujian bil ghoib yang diselenggarakan ketika siswa sudah menghafal 1 juz |
+| 18 | Frekuensi evaluasi | Wawancara | SUDAH | Harian, mingguan, semester |
+ 
 ## E. Pengguna, laporan, dan lingkungan
 | No | Informasi | Sumber yang disarankan | Status | Hasil |
 |----|-----------|------------------------|--------|-------|
-| 19 | Peran pengguna sistem (admin, guru, kepala sekolah, wali murid, dan lain-lain) dan hak aksesnya | Wawancara | SUDAH | pengguna aksesnya ya guru tahfidzedito. wali kelas, wali murid, siswa pelihat|
-| 20 | Format dan isi laporan perkembangan yang dibutuhkan | Dokumen sekolah / wawancara | SUDAH |sesuaikan formatnya |
-| 21 | Perangkat dan akses internet yang tersedia untuk guru | Observasi | SUDAH |laptop dan wifi |
-| 22 | Penggunaan istilah "santri" atau "siswa" di sekolah | Dokumen sekolah | SUDAH |santri dan siswa |
-
-## F. Keputusan peneliti yang masih terbuka
-| No | Keputusan | Status |
-|----|-----------|--------|
-| 23 | Persetujuan rumusan masalah (draf di identitas-penelitian.md) | SUDAH |
-| 24 | Persetujuan manfaat penelitian (draf) | SUDAH |
-| 25 | Metode pengembangan sistem | SUDAH |
-| 26 | Metode pengumpulan data dan teknik sampling/responden | SUDAH | mencatat hasil hafalan di buku siswa|
-| 27 | Metode pengujian sistem (mis. black box, UAT) | BELUM |buatkan |
-| 28 | Teknologi final (Laravel/PHP, MySQL, Bootstrap atau Tailwind) | Buartkan |
-| 29 | Isi ringkasan pedoman kampus pada buku-panduan-kampus.md | DRAF DIBUAT (perlu dicek peneliti) |
-
+| 19 | Peran pengguna dan hak akses | Wawancara | SUDAH | Guru tahfidz: editor. Wali kelas, wali murid, siswa: hanya melihat. Peran admin belum disebut. |
+| 20 | Format dan isi laporan perkembangan yang dibutuhkan | Dokumen sekolah / wawancara | SEBAGIAN | Format dari sekolah belum ada. Rancangan laporan akan dibuat sebagai usulan di BAB IV dan divalidasi guru. |
+| 21 | Perangkat dan akses internet untuk guru | Observasi | SUDAH | Laptop dan WiFi |
+| 22 | Penggunaan istilah "santri" atau "siswa" | Dokumen sekolah | SUDAH | Keduanya dipakai (santri dan siswa) |
+ 
+## F. Keputusan peneliti
+| No | Keputusan | Status | Keterangan |
+|----|-----------|--------|-----------|
+| 23 | Persetujuan rumusan masalah | SUDAH | Disetujui peneliti |
+| 24 | Persetujuan manfaat penelitian | SUDAH | Disetujui peneliti |
+| 25 | Metode pengembangan sistem | SUDAH | Nama metode belum tertulis di repository; isi di `identitas-penelitian.md` bagian 12.1 |
+| 26 | Metode pengumpulan data penelitian | SEBAGIAN | Entri peneliti ("mencatat hasil hafalan di buku siswa") menggambarkan praktik pencatatan saat ini, bukan metode penelitian. Metode yang dipakai (observasi, wawancara, dokumen sekolah) perlu dicatat kapan dan bagaimana dilakukan. |
+| 27 | Metode pengujian sistem | USULAN | Black box testing oleh peneliti dan UAT oleh guru tahfidz dan wali kelas; berita acara dari sekolah. Menunggu persetujuan. |
+| 28 | Teknologi final | USULAN | Laravel (PHP), MySQL, Blade + Bootstrap. Menunggu persetujuan. | Boleh
+| 29 | Ringkasan pedoman kampus | SUDAH | `00-PANDUAN/buku-panduan-kampus.md` |
+ 
 ## G. Terkait pedoman kampus
 | No | Hal yang perlu dikonfirmasi | Sumber yang disarankan | Status |
 |----|-----------------------------|------------------------|--------|
-| 30 | Nama lengkap, NIM, dan dosen pembimbing (untuk halaman judul dan pengesahan) | Peneliti | BELUM |
-| 31 | Jenis skripsi yang dipakai: Skripsi Program (BAB I–VI) atau Non Program | Dosen pembimbing / prodi | BELUM |
-| 32 | Daftar pustaka: pedoman menyebut APA 7 wajib, tetapi contoh pada bagian 6.12 tidak berformat APA. Format mana yang dipakai? | Dosen pembimbing | BELUM |
-| 33 | Syarat sumber: minimal 10 jurnal (maks. 5 tahun terakhir) di BAB II, minimal 12 buku di daftar pustaka. Apakah keduanya berlaku bersamaan? | Dosen pembimbing | BELUM |
-| 34 | Minimal 1 rujukan dari Jurnal Bangkit Indonesia: artikel mana yang relevan dengan topik | Peneliti (cari dan verifikasi sendiri) | BELUM |
-| 35 | Berita acara dan dokumentasi pengujian di sekolah (wajib jika objek penelitian instansi) | Pihak sekolah | BELUM |
-| 36 | Judul maksimal 4 baris pada halaman judul: cek panjang judul dengan font 14 pt kapital | Peneliti | BELUM |
-| 37 | Rencana jadwal penelitian (bentuk tabel) | Peneliti | BELUM |
-| 38 | Ketentuan format jurnal skripsi (template Bangkit Indonesia) sebagai luaran | Dosen pembimbing / prodi | BELUM |
+| 30 | Nama lengkap, NIM, dan dosen pembimbing (halaman judul dan pengesahan) | Peneliti | SUDAH | Pangestu Prima Setiaji, NIM 1222035, Dosbing Vita Rahayu, S.T., M.Kom
+| 31 | Jenis skripsi | Peneliti | SUDAH (Skripsi Program/pemrograman) |
+| 32 | Daftar pustaka: pedoman mewajibkan APA 7, tetapi contoh bagian 6.12 tidak berformat APA | Dosen pembimbing | SUDAH | Format APA
+| 33 | Syarat sumber: minimal 10 jurnal (maks. 5 tahun) di BAB II dan minimal 12 buku di daftar pustaka; berlaku bersamaan? | Dosen pembimbing | Sudah | sudah saya letakkan di 02-REFERENSI, ada di dalamnya
+| 34 | Minimal 1 rujukan dari Jurnal Bangkit Indonesia | Peneliti (cari dan verifikasi sendiri) | sudah |
+| 35 | Berita acara dan dokumentasi pengujian dari sekolah | Pihak sekolah | Sudah |
+| 36 | Judul maksimal 4 baris pada halaman judul (cek dengan font 14 pt kapital) | Peneliti | Sudah (jika kebanyakan tolong revisikan, nanti saya setor revisiannya ke dosbing |
+| 37 | Rencana jadwal penelitian (tabel) | Peneliti | BELUM |
+| 38 | Ketentuan format jurnal skripsi (template Bangkit Indonesia) | Dosen pembimbing / prodi | BELUM |
+ 
+## H. Pertanyaan baru dari pembaruan informasi
+| No | Pertanyaan | Status |
+|----|------------|--------|
+| 39 | Apakah binnazor (membaca Iqro/Al-Qur'an) dicatat di sistem, atau hanya setoran hafalan dan murojaah? | BELUM | dicatat melalui BPS (buku prestasi Santri)
+| 40 | Apakah ada admin pengelola akun? Jika tidak, siapa yang membuat akun guru, wali murid, dan siswa? | BELUM |
+| 41 | Skala lancar/mengulang berlaku per aspek (tajwid, kelancaran, makharijul huruf) atau untuk keseluruhan setoran? | BELUM | ada skalanya.
+| 42 | Apakah hasil ujian bil ghoib dicatat di sistem? | BELUM (karena biasanya cuma dari ingatan guru atau melalui postingan fb |
+| 43 | Apakah wali kelas hanya melihat, atau juga boleh mengubah data? (entri asli ambigu) | BELUM |
+| 44 | Kapan, di mana, dan dengan siapa informasi pada bagian A–E diperoleh (observasi atau wawancara)? | BELUM |
+ 
