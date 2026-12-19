@@ -6,11 +6,11 @@
 ## Identitas wawancara (isi oleh peneliti)
 | Item | Isi |
 |------|-----|
-| Tanggal dan waktu | |
+| Tanggal dan waktu |11 Januari 2027 |
 | Tempat | SD Islam Mambaus Sholah |
-| Pewawancara | |
+| Pewawancara |Pangestu Prima Setiaji |
 | Persetujuan narasumber untuk dicatat/dikutip | |
-| Cara pencatatan (rekaman, catatan tulisan) | |
+| Cara pencatatan (rekaman, catatan tulisan) |Catat dan Dokumentasi |
 
 ## Narasumber yang dirujuk peneliti
 | No | Narasumber | Peran | Status wawancara |
