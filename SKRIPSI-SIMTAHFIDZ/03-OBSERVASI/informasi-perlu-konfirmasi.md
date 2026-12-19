@@ -72,13 +72,13 @@ Status: `SUDAH` (ada keterangan), `SEBAGIAN`, `BELUM`, `USULAN` (rancangan asist
 | 37 | Rencana jadwal penelitian (tabel) | Peneliti | BELUM |
 | 38 | Ketentuan format jurnal skripsi (template Bangkit Indonesia) | Dosen pembimbing / prodi | BELUM |
  
-## H. Pertanyaan baru dari pembaruan informasi
-| No | Pertanyaan | Status |
-|----|------------|--------|
-| 39 | Apakah binnazor (membaca Iqro/Al-Qur'an) dicatat di sistem, atau hanya setoran hafalan dan murojaah? | BELUM | dicatat melalui BPS (buku prestasi Santri)
-| 40 | Apakah ada admin pengelola akun? Jika tidak, siapa yang membuat akun guru, wali murid, dan siswa? | BELUM |
-| 41 | Skala lancar/mengulang berlaku per aspek (tajwid, kelancaran, makharijul huruf) atau untuk keseluruhan setoran? | BELUM | ada skalanya.
-| 42 | Apakah hasil ujian bil ghoib dicatat di sistem? | BELUM (karena biasanya cuma dari ingatan guru atau melalui postingan fb |
-| 43 | Apakah wali kelas hanya melihat, atau juga boleh mengubah data? (entri asli ambigu) | BELUM |
-| 44 | Kapan, di mana, dan dengan siapa informasi pada bagian A–E diperoleh (observasi atau wawancara)? | BELUM |
- 
+## H. Pertanyaan Baru dari Pembaruan Informasi
+
+| No | Pertanyaan | Status | Jawaban / Keterangan |
+|----|------------|--------|----------------------|
+| 39 | Apakah *binnazor* (membaca Iqro/Al-Qur'an) dicatat di sistem, atau hanya setoran hafalan dan *murojaah*? | SUDAH (sebagian) | Saat ini *binnazor* dicatat melalui **Buku Prestasi Santri (BPS)**. *(Perlu dipastikan lagi apakah fitur pencatatan binnazor ini akan dimasukkan juga ke dalam sistem baru atau tidak).* |
+| 40 | Apakah ada admin pengelola akun? Jika tidak, siapa yang membuat akun guru, wali murid, dan siswa? | BELUM | `[BELUM DIKONFIRMASI]` *(Saran untuk sistem baru: perlu ditentukan apakah pengelola akun adalah Admin Sekolah/Tata Usaha, Wali Kelas, atau Guru Tahfidz).* |
+| 41 | Skala *lancar/mengulang* berlaku per aspek (tajwid, kelancaran, makharijul huruf) atau untuk keseluruhan setoran? | SUDAH (sebagian) | Ada skalanya. `[BELUM DIKONFIRMASI]` apakah skala tersebut diterapkan per masing-masing aspek (tajwid, kelancaran, makharijul huruf) atau satu skala gabungan untuk keseluruhan setoran. |
+| 42 | Apakah hasil ujian *bil ghoib* dicatat di sistem? | SUDAH (sebagian) | Saat ini hasil ujian *bil ghoib* belum tercatat rapi (biasanya hanya mengandalkan ingatan guru atau dibagikan melalui postingan Facebook). *(Perlu dipastikan apakah sistem baru wajib menyediakan fitur pencatatan hasil ujian bil ghoib).* |
+| 43 | Apakah wali kelas hanya melihat, atau juga boleh mengubah data? | BELUM | `[BELUM DIKONFIRMASI]` |
+| 44 | Kapan, di mana, dan dengan siapa informasi pada bagian A–E diperoleh (observasi atau wawancara)? | BELUM | **Lokasi:** SD Islam Mambaus Sholah, Bintan<br>**Narasumber:** Kariska Kristiana, S.Pd., Gr. (Wali Kelas 4), Suwaibatul Asslamiyah, dan Muhammad Syarofuddin (Guru Tahfidz)<br>**Metode:** Observasi dan catatan lapangan *(tanggal pasti: `[BELUM DIKONFIRMASI]`)*. |
